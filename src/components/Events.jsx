@@ -41,7 +41,7 @@ function EventCard({ title, event, delay }) {
       </p>
 
       <h3 style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '1.6rem',
         fontWeight: 300,
         color: 'var(--brown)',
@@ -68,7 +68,7 @@ function EventCard({ title, event, delay }) {
       }} />
 
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '1.05rem',
         color: 'var(--brown)',
         marginBottom: '4px',
@@ -77,7 +77,7 @@ function EventCard({ title, event, delay }) {
         {event.venue}
       </p>
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '0.875rem',
         color: 'var(--text-muted)',
         fontStyle: 'italic',
@@ -125,26 +125,30 @@ export function Events() {
     }}>
       <div style={{ maxWidth: 800, margin: '0 auto' }}>
         <p style={{
-          fontFamily: 'var(--font-sans)',
+          fontFamily: 'var(--font-primary)',
           fontSize: '10px',
           letterSpacing: '0.25em',
-          color: 'var(--gold)',
+          color: 'var(--brown)',
           textTransform: 'uppercase',
           textAlign: 'center',
           marginBottom: '0.5rem',
         }}>
-          Turut Mengundang
+          Dengan penuh rasa syukur atas rahmat dan ridho Allah SWT, 
+          kami mengundang Bapak/Ibu/Saudara/i untuk hadir 
+          dan memberikan doa restu pada rangkaian acara pernikahan kami
+           yang akan diselenggarakan pada:
         </p>
         <h2 style={{
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontSize: 'clamp(1.8rem, 5vw, 2.5rem)',
           fontWeight: 300,
-          color: 'var(--brown)',
+          color: 'var(--gold)',
           textAlign: 'center',
           marginBottom: '0.75rem',
         }}>
-          Detail Acara
+          {config.dateDisplay}
         </h2>
+
         <FloralDivider style={{ marginBottom: '3rem' }} />
 
         <div style={{

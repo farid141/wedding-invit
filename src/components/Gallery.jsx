@@ -43,7 +43,7 @@ export function Gallery() {
           Galeri
         </p>
         <h2 style={{
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontSize: 'clamp(1.8rem, 5vw, 2.5rem)',
           fontWeight: 300,
           color: 'var(--brown)',
@@ -93,7 +93,7 @@ export function Gallery() {
 
         <p style={{
           textAlign: 'center',
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontSize: '0.8rem',
           fontStyle: 'italic',
           color: 'var(--text-muted)',

@@ -5,30 +5,33 @@
 export const config = {
   // Pasangan
   bride: {
-    name: 'Siti Rahayu',
-    fullName: 'Siti Rahayu Putri, S.Pd.',
-    parents: 'Bapak Ahmad Fauzi & Ibu Sari Dewi',
+    nickName: 'Nufi',
+    firstName: 'Nuril',
+    lastName: 'FIKRIYAH',
+    parents: 'Putri pertama Bpk. Pudjianto & Ibu J. Naqiyah',
   },
   groom: {
-    name: 'Rizky Pratama',
-    fullName: 'Rizky Pratama Santoso, S.T.',
-    parents: 'Bapak Hendra Santoso & Ibu Nur Aini',
+    nickName: 'Ardi',
+    firstName: 'Ardi',
+    lastName: 'AINNUR RIZKY',
+    parents: 'Putra pertama Bpk. Madjuri & Ibu Sumiati',
   },
 
   // Tanggal & Waktu
+  dateDisplay: 'Sabtu, 31 Oktober 2026',
   akad: {
-    date: '2025-08-17',        // format YYYY-MM-DD
-    dateDisplay: 'Ahad, 17 Agustus 2025',
-    time: '08.00 – 10.00 WIB',
+    date: '2026-10-31',
+    dateDisplay: 'Sabtu, 31 Oktober 2026',
+    time: 'Pukul 08.00 WIB – selesai',
     venue: 'Masjid Al-Ikhlas',
     address: 'Jl. Merdeka No. 12, Bandung',
     mapsUrl: 'https://maps.google.com/?q=Masjid+Al-Ikhlas+Bandung',
     wazeUrl: 'https://waze.com/ul?q=Masjid+Al-Ikhlas+Bandung',
   },
   resepsi: {
-    date: '2025-08-17',
-    dateDisplay: 'Ahad, 17 Agustus 2025',
-    time: '11.00 – 14.00 WIB',
+    date: '2026-10-31',
+    dateDisplay: 'Sabtu, 31 Oktober 2026',
+    time: 'Pukul 11.00 – 14.00 WIB',
     venue: 'Gedung Serbaguna Graha Indah',
     address: 'Jl. Kopo Raya No. 88, Bandung',
     mapsUrl: 'https://maps.google.com/?q=Graha+Indah+Bandung',
@@ -36,12 +39,12 @@ export const config = {
   },
 
   // Countdown target (gunakan tanggal akad)
-  countdownTarget: '2025-08-17T08:00:00',
+  countdownTarget: '2026-10-31T08:00:00',
 
   // Rekening
   rekening: [
-    { bank: 'BCA', number: '1234567890', name: 'Siti Rahayu Putri', qris: null },
-    { bank: 'Mandiri', number: '0987654321', name: 'Rizky Pratama Santoso', qris: null },
+    { bank: 'BCA', number: '000000000000000', name: 'Nuril Fikriyah', qris: null },
+    { bank: 'BNI', number: '000000000000000', name: 'Rizky Pratama Santoso', qris: null },
   ],
 
   // Google Apps Script URL untuk RSVP

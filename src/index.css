@@ -16,8 +16,9 @@
   --text: #2C1D14;
   --text-muted: #7A5C48;
   --border: rgba(184, 150, 106, 0.25);
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Tenor Sans', sans-serif;
+  --font-primary: 'EB Garamond', cursive;
+  --font-secondary: 'Great Vibes', cursive;
+  --font-arab: "Noto Naskh Arabic", serif;
 }
 
 html {
@@ -25,7 +26,7 @@ html {
 }
 
 body {
-  font-family: var(--font-serif);
+  font-family: var(--font-primary);
   background-color: var(--cream);
   color: var(--text);
   overflow-x: hidden;

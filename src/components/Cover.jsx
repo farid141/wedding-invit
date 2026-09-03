@@ -52,8 +52,8 @@ export function Cover({ guestName, onOpen }) {
       }}>
         {/* Bismillah */}
         <p style={{
-          fontFamily: 'var(--font-sans)',
-          fontSize: '11px',
+          fontFamily: 'var(--font-arab)',
+          fontSize: '2.5rem',
           letterSpacing: '0.2em',
           color: 'var(--gold)',
           textTransform: 'uppercase',
@@ -64,77 +64,77 @@ export function Cover({ guestName, onOpen }) {
         </p>
 
         <p style={{
-          fontFamily: 'var(--font-sans)',
-          fontSize: '11px',
+          fontSize: '20px',
           letterSpacing: '0.25em',
           color: 'var(--text-muted)',
           textTransform: 'uppercase',
           marginBottom: '1.5rem',
         }}>
-          Undangan Pernikahan
+          The Wedding of
         </p>
 
         <Ornament style={{ margin: '0 auto 1.5rem' }} />
 
-        <h1 style={{
-          fontFamily: 'var(--font-serif)',
-          fontSize: 'clamp(2.8rem, 8vw, 4.5rem)',
-          fontWeight: 300,
-          lineHeight: 1.1,
-          color: 'var(--brown)',
-          letterSpacing: '-0.01em',
-          marginBottom: '0.5rem',
-        }}>
-          {config.bride.name}
-        </h1>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '1rem', marginBottom: '2rem' }}>
+          <h1 style={{
+            fontFamily: 'var(--font-secondary)',
+            fontSize: 'clamp(2.8rem, 8vw, 7.5rem)',
+            fontWeight: 300,
+            lineHeight: 1.1,
+            color: 'var(--brown)',
+            letterSpacing: '-0.01em',
+            marginBottom: '0.5rem',
+          }}>
+            {config.bride.nickName}
+          </h1>
 
-        <p style={{
-          fontFamily: 'var(--font-serif)',
-          fontSize: '1.3rem',
-          color: 'var(--gold)',
-          fontStyle: 'italic',
-          marginBottom: '0.5rem',
-        }}>
-          &amp;
-        </p>
+          <p style={{
+            fontFamily: 'var(--font-secondary)',
+            fontSize: '1.3rem',
+            color: 'var(--gold)',
+            fontStyle: 'italic',
+            marginBottom: '0.5rem',
+          }}>
+            &amp;
+          </p>
 
-        <h1 style={{
-          fontFamily: 'var(--font-serif)',
-          fontSize: 'clamp(2.8rem, 8vw, 4.5rem)',
-          fontWeight: 300,
-          lineHeight: 1.1,
-          color: 'var(--brown)',
-          letterSpacing: '-0.01em',
-          marginBottom: '2rem',
-        }}>
-          {config.groom.name}
-        </h1>
+          <h1 style={{
+            fontFamily: 'var(--font-secondary)',
+            fontSize: 'clamp(2.8rem, 8vw, 7.5rem)',
+            fontWeight: 300,
+            lineHeight: 1.1,
+            color: 'var(--brown)',
+            letterSpacing: '-0.01em',
+            marginBottom: '0.5rem',
+          }}>
+            {config.groom.nickName}
+          </h1>
+        </div>
+
 
         <Ornament style={{ margin: '0 auto 2rem' }} />
 
         <p style={{
-          fontFamily: 'var(--font-serif)',
-          fontSize: '1rem',
+          fontFamily: 'var(--font-primary)',
+          fontSize: '2rem',
           color: 'var(--text-muted)',
           marginBottom: '0.5rem',
-          fontStyle: 'italic',
         }}>
           {config.akad.dateDisplay}
         </p>
 
-        {guestName && (
-          <p style={{
-            fontFamily: 'var(--font-sans)',
-            fontSize: '11px',
-            letterSpacing: '0.15em',
-            color: 'var(--text-muted)',
-            textTransform: 'uppercase',
-            marginBottom: '2rem',
-            marginTop: '1.5rem',
-          }}>
-            Kepada Yth. <span style={{ color: 'var(--gold)' }}>{guestName}</span>
-          </p>
-        )}
+        <p style={{
+          fontSize: '1rem',
+          letterSpacing: '0.15em',
+          color: 'var(--text-muted)',
+          textTransform: 'uppercase',
+          marginBottom: '2rem',
+          marginTop: '1.5rem',
+        }}>
+          Kepada Yth. <br/>
+          Bapak/Ibu/Saudara/i<br/>
+          <span style={{ color: 'var(--gold)' }}>{guestName ?? '-' }</span>
+        </p>
 
         <button onClick={onOpen} style={{
           marginTop: '2rem',
@@ -143,7 +143,7 @@ export function Cover({ guestName, onOpen }) {
           border: '0.5px solid var(--gold)',
           color: 'var(--brown)',
           fontFamily: 'var(--font-sans)',
-          fontSize: '11px',
+          fontSize: '14px',
           letterSpacing: '0.2em',
           textTransform: 'uppercase',
           cursor: 'pointer',

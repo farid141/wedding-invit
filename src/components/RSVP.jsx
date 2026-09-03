@@ -9,7 +9,7 @@ const inputStyle = {
   background: 'var(--white)',
   border: '0.5px solid var(--border)',
   borderRadius: 0,
-  fontFamily: 'var(--font-serif)',
+  fontFamily: 'var(--font-primary)',
   fontSize: '1rem',
   color: 'var(--text)',
   outline: 'none',
@@ -76,7 +76,7 @@ export function RSVP({ guestName }) {
           Konfirmasi Kehadiran
         </p>
         <h2 style={{
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontSize: 'clamp(1.8rem, 5vw, 2.5rem)',
           fontWeight: 300,
           color: 'var(--brown)',
@@ -98,10 +98,10 @@ export function RSVP({ guestName }) {
               color: 'var(--gold)',
               fontSize: '1.4rem',
             }}>✓</div>
-            <h3 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.6rem', fontWeight: 300, color: 'var(--brown)', marginBottom: '0.75rem' }}>
+            <h3 style={{ fontFamily: 'var(--font-primary)', fontSize: '1.6rem', fontWeight: 300, color: 'var(--brown)', marginBottom: '0.75rem' }}>
               Terima kasih!
             </h3>
-            <p style={{ fontFamily: 'var(--font-serif)', fontStyle: 'italic', color: 'var(--text-muted)', lineHeight: 1.7 }}>
+            <p style={{ fontFamily: 'var(--font-primary)', fontStyle: 'italic', color: 'var(--text-muted)', lineHeight: 1.7 }}>
               {form.attendance === 'hadir'
                 ? 'Kami sangat senang Anda dapat hadir. Sampai jumpa di hari bahagia kami!'
                 : 'Doa dan restu Anda sangat berarti bagi kami.'}

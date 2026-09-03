@@ -14,21 +14,21 @@ function PersonCard({ person, align }) {
         background: 'var(--cream-dark)',
         color: 'var(--gold)',
         fontSize: '1.5rem',
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
       }}>
-        {person.name.charAt(0)}
+        {person.firstName}
       </div>
       <h3 style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '1.4rem',
         fontWeight: 400,
         color: 'var(--brown)',
         marginBottom: '6px',
       }}>
-        {person.fullName}
+        {person.lastName}
       </h3>
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '0.85rem',
         color: 'var(--text-muted)',
         fontStyle: 'italic',
@@ -50,10 +50,11 @@ export function Couple() {
       opacity: visible ? 1 : 0,
       transform: visible ? 'none' : 'translateY(30px)',
       transition: 'opacity 0.8s ease, transform 0.8s ease',
+      minHeight: '100vh',
     }}>
       <div style={{ maxWidth: 680, margin: '0 auto', textAlign: 'center' }}>
         <p style={{
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontSize: '1rem',
           fontStyle: 'italic',
           color: 'var(--text-muted)',
@@ -84,7 +85,7 @@ export function Couple() {
         }}>
           <PersonCard person={config.bride} />
           <div style={{
-            fontFamily: 'var(--font-serif)',
+            fontFamily: 'var(--font-primary)',
             fontSize: '2.5rem',
             fontStyle: 'italic',
             color: 'var(--gold)',

@@ -28,7 +28,7 @@ export default function App() {
       <Cover guestName={guestName} onOpen={handleOpen} />
 
       {/* Konten undangan — muncul setelah dibuka */}
-      <div
+      {opened && (<div
         id="main-content"
         style={{
           opacity: opened ? 1 : 0,
@@ -43,7 +43,7 @@ export default function App() {
         <RSVP guestName={guestName} />
         <Amplop />
         <Footer />
-      </div>
+      </div>)}
 
       {/* Floating music player */}
       {opened && <MusicPlayer />}

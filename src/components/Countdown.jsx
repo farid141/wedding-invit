@@ -7,7 +7,7 @@ function TimeUnit({ value, label }) {
   return (
     <div style={{ textAlign: 'center', minWidth: 64 }}>
       <div style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: 'clamp(2.5rem, 7vw, 3.5rem)',
         fontWeight: 300,
         color: 'var(--brown)',
@@ -57,7 +57,7 @@ export function Countdown() {
       <FloralDivider style={{ marginBottom: '3rem' }} />
 
       {isPast ? (
-        <p style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', fontStyle: 'italic', color: 'var(--text-muted)' }}>
+        <p style={{ fontFamily: 'var(--font-primary)', fontSize: '1.5rem', fontStyle: 'italic', color: 'var(--text-muted)' }}>
           Alhamdulillah, hari yang dinantikan telah tiba ✨
         </p>
       ) : (

@@ -33,7 +33,7 @@ function RekeningCard({ rek }) {
         {rek.bank}
       </p>
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '1.5rem',
         fontWeight: 300,
         color: 'var(--brown)',
@@ -43,7 +43,7 @@ function RekeningCard({ rek }) {
         {rek.number}
       </p>
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '0.875rem',
         fontStyle: 'italic',
         color: 'var(--text-muted)',
@@ -93,7 +93,7 @@ export function Amplop() {
           Hadiah
         </p>
         <h2 style={{
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontSize: 'clamp(1.8rem, 5vw, 2.5rem)',
           fontWeight: 300,
           color: 'var(--brown)',
@@ -104,7 +104,7 @@ export function Amplop() {
         <FloralDivider style={{ marginBottom: '1rem' }} />
 
         <p style={{
-          fontFamily: 'var(--font-serif)',
+          fontFamily: 'var(--font-primary)',
           fontStyle: 'italic',
           color: 'var(--text-muted)',
           fontSize: '0.95rem',

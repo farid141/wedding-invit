@@ -22,7 +22,7 @@ export function Footer() {
       </p>
 
       <h2 style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: 'clamp(2rem, 6vw, 3rem)',
         fontWeight: 300,
         color: 'var(--cream)',
@@ -32,7 +32,7 @@ export function Footer() {
         {config.bride.name}
       </h2>
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: '1.2rem',
         fontStyle: 'italic',
         color: 'var(--gold-light)',
@@ -41,7 +41,7 @@ export function Footer() {
         &amp;
       </p>
       <h2 style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontSize: 'clamp(2rem, 6vw, 3rem)',
         fontWeight: 300,
         color: 'var(--cream)',
@@ -53,7 +53,7 @@ export function Footer() {
       <Ornament style={{ margin: '0 auto 2rem', opacity: 0.5 }} />
 
       <p style={{
-        fontFamily: 'var(--font-serif)',
+        fontFamily: 'var(--font-primary)',
         fontStyle: 'italic',
         fontSize: '0.9rem',
         color: 'var(--gold-light)',
