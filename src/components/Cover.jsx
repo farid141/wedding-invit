@@ -50,19 +50,6 @@ export function Cover({ guestName, onOpen }) {
         opacity: visible ? 1 : 0, transform: visible ? 'none' : 'translateY(20px)',
         transition: 'opacity 1s ease, transform 1s ease',
       }}>
-        {/* Bismillah */}
-        <p style={{
-          fontFamily: 'var(--font-arab)',
-          fontSize: '2.5rem',
-          letterSpacing: '0.2em',
-          color: 'var(--gold)',
-          textTransform: 'uppercase',
-          marginBottom: '2rem',
-          opacity: 0.8,
-        }}>
-          بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
-        </p>
-
         <p style={{
           fontSize: '20px',
           letterSpacing: '0.25em',

@@ -62,6 +62,53 @@ function doPost(e) {
     .createTextOutput(JSON.stringify({ status: 'ok' }))
     .setMimeType(ContentService.MimeType.JSON);
 }
+
+function doGet(e) {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  const rows = sheet.getDataRange().getValues();
+
+  // Baris pertama adalah header
+  const data = rows.slice(1);
+
+  // Dedup berdasarkan nama: nama sama dihitung 1,
+  // yang dipakai adalah entri paling terakhir (update terbaru)
+  const unique = new Map();
+
+  data.forEach((row) => {
+    const nama = String(row[1]).trim().toLowerCase();
+    if (!nama) return;
+
+    unique.set(nama, {
+      kehadiran: String(row[2]).toLowerCase(),
+      tamu: Number(row[3]) || 0,
+    });
+  });
+
+  let hadir = 0;
+  let tidakHadir = 0;
+  let totalTamu = 0;
+
+  unique.forEach(({ kehadiran, tamu }) => {
+    if (kehadiran === 'hadir') {
+      hadir += 1;
+      totalTamu += tamu;
+    } else if (kehadiran === 'tidak hadir') {
+      tidakHadir += 1;
+    }
+  });
+
+  const result = {
+    hadir,
+    tidakHadir,
+    totalTamu,
+    totalRespons: hadir + tidakHadir,
+    totalNamaUnik: unique.size,
+  };
+
+  return ContentService
+    .createTextOutput(JSON.stringify(result))
+    .setMimeType(ContentService.MimeType.JSON);
+}
 ```
 
 3. Klik **Deploy → New Deployment → Web App**

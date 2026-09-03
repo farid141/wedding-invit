@@ -8,6 +8,7 @@ import { RSVP } from './components/RSVP'
 import { Amplop } from './components/Amplop'
 import { Footer } from './components/Footer'
 import { MusicPlayer } from './components/MusicPlayer'
+import { AyatQuran } from './components/AyatQuran'
 
 export default function App() {
   const [opened, setOpened] = useState(false)
@@ -36,12 +37,12 @@ export default function App() {
           pointerEvents: opened ? 'auto' : 'none',
         }}
       >
+        <AyatQuran />
         <Couple />
-        <Countdown />
         <Events />
-        <Gallery />
-        <RSVP guestName={guestName} />
+        {/* <Gallery /> */}
         <Amplop />
+        <RSVP guestName={guestName} />
         <Footer />
       </div>)}
 
